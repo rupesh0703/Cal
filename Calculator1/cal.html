@@ -4,17 +4,35 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Calculator</title>
+    <link rel="stylesheet" href="index.css">
 </head>
 <body>
-    <input id="num1" type="text"  inputmode="numeric">
-    <input id="num2" type="text"  inputmode="numeric">
-    <p id="sum1"></p>
-    <button  onclick="ad()">Add</button>
-    <button  onclick="sub()">Sub</button>
-    <button  onclick="mul()">Mul</button>
-    <button  onclick="div()">Div</button>
-    <button id="sum"onclick=calu()>SUM</button>
-    <p id="out"></p>
-    <script src="cal.js"></script>
+    <div>
+
+        <div id="heading">
+            
+            <h1>Calculator</h1>
+        </div>
+        <div id="input">
+        <div id="numi">
+        <input id="num1" type="text"  inputmode="numeric" placeholder="0">
+        <input id="num2" type="text"  inputmode="numeric" placeholder="0">
+        <div  >
+        <p id="sum1"></p>
+        </div>
+        <div >
+        <p id="out"></p>
+        </div>
+        </div>
+        <div id="opt">
+        <button  onclick="ad()">Add</button>
+        <button  onclick="sub()">Sub</button>
+        <button  onclick="mul()">Mul</button>
+        <button  onclick="div()">Div</button>
+        <button id="sum"onclick=calu()>SUM</button>
+            </div>
+        </div>
+        <script src="cal.js"></script>
+    </div>
 </body>
 </html>
