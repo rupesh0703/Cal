@@ -1,0 +1,78 @@
+* {
+  margin: 0;
+  box-sizing: border-box;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+#heading {
+  display: flex;
+  justify-content: center;
+  margin:40px auto;
+}
+
+#input {
+  display: flex;
+  width: 640px;
+  flex-wrap: wrap;
+  height: 400px;
+  margin: 80px auto;
+  box-shadow: 0px 0px 4px 1px ;
+  background-color: #F7F3E3;
+}
+
+#numi {
+  display: flex;
+  flex-direction: column;
+  height: 200px;
+  width: 640px;
+  justify-content: space-around;
+  align-items: end;
+  flex-wrap: wrap;
+  border-bottom: 3px solid;
+  
+}
+
+#num1,
+#num2 {
+    height: 40px;
+    width: 300px;
+  text-align: end;
+  padding: 10px;
+  font-weight: bolder;
+  margin:0px 10px;
+  border: none;
+}
+#out,#sum1{
+    
+   height: 40px;
+   width: 300px;
+  text-align: end;
+  padding: 10px;
+  margin:0px 10px;
+}
+
+
+#opt {
+    display: flex;
+    height: 50%;
+    width: 640px;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+button{
+    height: 50px;
+    width:100px;
+    margin: 0px 15px;
+    background-color: #FFFFFF;
+    border: none;
+    border-radius:10px ;
+}
+#sum{
+    border-radius: 50px;
+    background-color: #2B2118;
+    color: #FFFFFF;
+}
+#sum:hover{
+    background-color: #4d3f34;
+}
