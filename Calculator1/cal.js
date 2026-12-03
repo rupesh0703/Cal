@@ -20,15 +20,18 @@ function calu(){
    const n2= Number(num2.value)
     sum1
     if(sum1.textContent==="+"){
+        
         out.textContent=n1+n2
     }
     else if(sum1.textContent==="-"){
         out.textContent=n1-n2
+        
     }
     else if(sum1.textContent==="×"){
         out.textContent=n1*n2
     }
     else if(sum1.textContent==="÷"){
         out.textContent=n1/n2
+
     }
 }
